@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="OLAS CAFE - Specialty Coffee in Al Salamat, Al Ain. Ethiopian V60, Strawberry V60 & more.">
+  <title>OLAS CAFE | Al Ain</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Amiri:wght@400;700&amp;display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --purple: #4B0082;
+      --gold: #D4AF37;
+      --beige: #F5F5DC;
+    }
+
+    body {
+      font-family: 'Montserrat', system-ui, sans-serif;
+    }
+
+    .arabic {
+      font-family: 'Amiri', serif;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.09);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+    }
+
+    .hero-bg {
+      background-image: linear-gradient(rgba(75, 0, 130, 0.5), rgba(75, 0, 130, 0.5)), url("Imge/cafe.png");
+      background-size: cover;
+      background-position: center;
+    }
+
+    .menu-card {
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .menu-card:hover {
+      transform: translateY(-15px);
+      box-shadow: 0 30px 60px -15px rgb(75 0 130 / 0.3);
+    }
+  </style>
+</head>
+
+<body class="bg-[#FAF9F6] text-[#1F1F1F] overflow-x-hidden">
+  <!-- Navigation -->
+  <nav class="fixed top-0 left-0 right-0 z-50 glass py-6">
+    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <span class="text-4xl font-bold tracking-tighter" style="color: var(--purple);">OLAS</span>
+        <span class="arabic text-2xl text-[#D4AF37]">أولاس كافيه</span>
+      </div>
+      <div class="hidden md:flex gap-8 text-sm font-medium">
+        <a href="#menu" class="hover:text-[#D4AF37]">Menu</a>
+        <a href="#vibe" class="hover:text-[#D4AF37]">The Vibe</a>
+        <a href="#peaceful" class="hover:text-[#D4AF37]">Peaceful Moments</a>
+        <a href="#visit" class="hover:text-[#D4AF37]">Visit Us</a>
+      </div>
+      <a href="https://www.instagram.com/olascafe.ae" target="_blank" class="text-2xl hover:text-[#D4AF37]">📷</a>
+    </div>
+  </nav>
+  <!-- Hero -->
+  <section class="hero-bg h-screen flex items-center justify-center relative text-white">
+    <div class="absolute inset-0 bg-gradient-to-b from-transparent via-black/40 to-black/70"></div>
+    <div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
+      <h1 class="text-5xl md:text-7xl font-semibold tracking-tighter leading-none mb-6"> Where Specialty Coffee<br>Meets
+        Emirati Elegance </h1>
+      <p class="text-xl md:text-2xl mb-10">Al Salamat, Al Ain • Your peaceful coffee sanctuary</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#menu" class="px-12 py-5 bg-[#D4AF37] text-[#4B0082] font-semibold rounded-2xl text-lg">Explore
+          Menu</a>
+        <a href="#visit"
+          class="px-12 py-5 border-2 border-white hover:bg-white hover:text-[#4B0082] rounded-2xl text-lg">Visit Us</a>
+      </div>
+    </div>
+  </section>
+  <!-- The Vibe -->
+  <section id="vibe" class="py-24 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-16">
+      <h2 class="text-5xl font-semibold tracking-tight mb-3" style="color: var(--purple);">The Calm Within the Oasis
+      </h2>
+      <p class="text-lg text-gray-600 max-w-lg mx-auto">Minimalist luxury interiors designed for focus and beautiful
+        moments in Al Ain.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <img src="Imge/place 1.jpeg" alt="Interior" class="rounded-3xl shadow-2xl">
+      <img src="Imge/place 2.jpeg" alt="V60 Station" class="rounded-3xl shadow-2xl">
+      <img src="Imge/place 3.png" alt="Cozy Area" class="rounded-3xl shadow-2xl">
+    </div>
+  </section>
+  <!-- Menu - Best Sellers with WhatsApp -->
+  <section id="menu" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-5xl font-semibold tracking-tight mb-3" style="color: var(--purple);">Best Sellers</h2>
+        <p class="text-lg text-gray-600">Popular on Talabat</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="menu-card glass border border-[#D4AF37]/20 rounded-3xl overflow-hidden bg-white/70">
+          <img src="Imge/etheopei.png" alt="Ethiopian V60" class="w-full h-64 object-cover">
+          <div class="p-8">
+            <div class="flex justify-between items-start mb-4">
+              <h3 class="text-2xl font-semibold">Ethiopian V60</h3>
+              <p class="text-sm text-gray-500">AED 25</p>
+            </div>
+            <p class="text-gray-600 mb-6">قهوة إثيوبية مطحونة مخمرة ببطء باستخدام الماء الساخن في التقطير.</p>
+            <button
+              onclick="window.open('https://wa.me/971553835546?text=I%20would%20like%20to%20order%20Ethiopian%20V60', '_blank')"
+              class="w-full py-4 border border-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#4B0082] transition-all rounded-2xl font-medium">
+              Order via WhatsApp </button>
+          </div>
+        </div>
+        <div class="menu-card glass border border-[#D4AF37]/20 rounded-3xl overflow-hidden bg-white/70">
+          <img src="Imge/matcha.png" alt="Cold Matcah" class="w-full h-64 object-cover">
+          <div class="p-8">
+            <div class="flex justify-between items-start mb-4">
+              <h3 class="text-2xl font-semibold">Cold Matcah</h3>
+              <p class="text-sm text-gray-500">AED 27</p>
+            </div>
+            <p class="text-gray-600 mb-6">ماتشا بارد. مزيج ناعم من شاي ماتشا الفاخر والحليب البارد، بنكهة عشبية هادئة مع لمسة كريمية تنعش الحواس وتحفزها.</p>
+            <button
+              onclick="window.open('https://wa.me/971553835546?text=I%20would%20like%20to%20order%20Cold%20Matcah', '_blank')"
+              class="w-full py-4 border border-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#4B0082] transition-all rounded-2xl font-medium">
+              Order via WhatsApp </button>
+          </div>
+        </div>
+        <div class="menu-card glass border border-[#D4AF37]/20 rounded-3xl overflow-hidden bg-white/70">
+          <img src="Imge/spainsh latte.png" alt="Spanish Latte" class="w-full h-64 object-cover">
+          <div class="p-8">
+            <div class="flex justify-between items-start mb-4">
+              <h3 class="text-2xl font-semibold">Spanish Latte</h3>
+              <p class="text-sm text-gray-500">AED 20</p>
+            </div>
+            <p class="text-gray-600 mb-6">إسبرسو مخلوط مع الحليب والحليب المكثف ويقدم ساخناً.</p>
+            <button
+              onclick="window.open('https://wa.me/971553835546?text=I%20would%20like%20to%20order%20Spanish%20Latte', '_blank')"
+              class="w-full py-4 border border-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#4B0082] transition-all rounded-2xl font-medium">
+              Order via WhatsApp </button>
+          </div>
+        </div>
+        <div class="menu-card glass border border-[#D4AF37]/20 rounded-3xl overflow-hidden bg-white/70">
+          <img src="Imge/cake.png" alt="Cheesecake" class="w-full h-64 object-cover">
+          <div class="p-8">
+            <div class="flex justify-between items-start mb-4">
+              <h3 class="text-2xl font-semibold">Cheesecake</h3>
+              <p class="text-sm text-gray-500">AED 14</p>
+            </div>
+            <p class="text-gray-600 mb-6">قطعة ناعمة تذوب بالفم، تجربة تشيز كيك ما تنسى.</p>
+            <button
+              onclick="window.open('https://wa.me/971553835546?text=I%20would%20like%20to%20order%20Cheesecake', '_blank')"
+              class="w-full py-4 border border-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#4B0082] transition-all rounded-2xl font-medium">
+              Order via WhatsApp </button>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-16">
+        <a href="https://www.talabat.com/uae/restaurant/760327/olas-cafe?aid=3944" target="_blank"
+          class="inline-flex items-center gap-4 px-8 py-5 bg-[#D4AF37] text-[#4B0082] rounded-2xl font-semibold text-lg hover:bg-white transition-all">
+          View Full Menu on Talabat → </a>
+      </div>
+    </div>
+  </section>
+  <!-- Peaceful Moments -->
+  <section id="peaceful" class="py-24 px-6 bg-[#FAF9F6]">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-5xl font-semibold mb-8" style="color: var(--purple);">Your Sanctuary in Al Ain</h2>
+      <p class="text-xl text-gray-700 max-w-2xl mx-auto"> A calm and elegant space where students, professionals and
+        families enjoy specialty coffee in the heart of Al Salamat. </p>
+    </div>
+  </section>
+  <!-- Visit Us -->
+  <section id="visit" class="py-24 px-6 bg-white">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16">
+      <div>
+        <h2 class="text-5xl font-semibold mb-8" style="color: var(--purple);">Come Find Your Calm</h2>
+        <p class="text-2xl font-medium mb-2">Al Salamat 1, Al Ain</p>
+        <p class="text-gray-600 mb-8">Abu Dhabi Emirate, UAE</p>
+        <div class="space-y-6 text-lg">
+          <div>
+            <p class="uppercase text-xs tracking-widest text-gray-500">Hours</p>
+            <p>Daily: 7:00 AM – 11:30 PM</p>
+          </div>
+          <div>
+            <p class="uppercase text-xs tracking-widest text-gray-500">Phone</p>
+            <a href="tel:+971553835546" class="hover:text-[#D4AF37]">+971 55 383 5546</a>
+          </div>
+        </div>
+        <a href="https://wa.me/971553835546" target="_blank"
+          class="mt-10 inline-block px-10 py-5 bg-[#25D366] text-white rounded-2xl text-lg font-medium"> Message us on
+          WhatsApp </a>
+      </div>
+      <div class="rounded-3xl overflow-hidden shadow-2xl h-96">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7166.707766947855!2d55.578242566623736!3d24.207609259139502!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e8aad004e05c233%3A0x48eac7bd1eb65720!2zT2xhcyBDYWZlIC0g2KPZiNmE2KfYsyDZg9in2YHZitmH!5e0!3m2!1sen!2sae!4v1777720795851!5m2!1sen!2sae"
+          width="610" height="384" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+  <!-- Footer -->
+  <footer class="bg-[#1F1F1F] text-white/80 py-16 text-center">
+    <p class="text-4xl font-bold mb-2" style="color: var(--gold);">OLAS</p>
+    <p class="arabic text-2xl">أولاس كافيه</p>
+    <p class="mt-8 text-sm">© 2026 OLAS CAFE • Al Salamat 1, Al Ain, UAE</p>
+  </footer>
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/971553835546" target="_blank"
+    class="fixed bottom-8 right-8 bg-[#25D366] w-16 h-16 rounded-full flex items-center justify-center text-4xl shadow-2xl hover:scale-110 transition-all z-50">💬</a>
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        if (this.getAttribute('href') !== '#') {
+          e.preventDefault();
+          document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
